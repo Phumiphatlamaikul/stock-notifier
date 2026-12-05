@@ -1,1 +1,1 @@
-# stock-notifier
+# stock-notifierLow stock notification system
